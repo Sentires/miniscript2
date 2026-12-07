@@ -1,5 +1,13 @@
 # MiniScript 2.0
 
+> [!TIP]
+> This is a Unity UPM branch of MiniScript2. Install via the following git URL:
+> `https://github.com/Sentires/miniscript2.git?path=/cs#upm`
+>
+> I'm just copying https://github.com/ashtonmeuser who made a version for the original MiniScript repo below:
+> `https://github.com/ashtonmeuser/miniscript.git?path=/MiniScript-cs#upm`
+
+
 MiniScript 2.0 is a complete rewrite of the [MiniScript](https://miniscript.org) language.  It is the cornerstone of the [2026 MiniScript Road Map](https://dev.to/joestrout/miniscript-road-map-for-2026-17mh).  For MiniScript 1.x source code, see [here](https://github.com/JoeStrout/miniscript).
 
 MiniScript 2.0 is developed in C# and transpiled to C++ for production performance. The VM uses 32-bit fixed-width instructions and supports computed-goto dispatch on supported compilers.  Thanks to a performance-first design throughout, MiniScript 2 is up to **45X faster** than MiniScript 1.  It also includes some nice new language features, including a new `error` type and frozen (immutable) lists and maps.
